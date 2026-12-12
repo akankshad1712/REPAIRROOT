@@ -354,4 +354,91 @@ REPAIRROOT is being developed with a security-first mindset, but its current imp
 | Area | Current position |
 |---|---|
 | Repair hash integrity | Implemented and tested |
-| Transactional
+| Transactional append | Implemented |
+| Product-level concurrency control | Implemented |
+| Keycloak infrastructure | Configured locally |
+| Spring Security JWT validation | Planned |
+| Role-based authorization | Planned |
+| Product ownership enforcement | Planned |
+| Technician identity verification | Planned |
+| Private evidence storage | Planned |
+| External immutable audit anchoring | Planned |
+| Production backup and recovery | Planned |
+
+The hash-chain mechanism should be understood as tamper evidence, not proof of real-world truth.
+
+See [`docs/security.md`](docs/security.md) for the security considerations and [`docs/architecture.md`](docs/architecture.md) for architectural decisions.
+
+## 12 — Engineering roadmap
+
+### Phase 1 — Core integrity foundation
+- [x] Product identity model
+- [x] Product REST endpoints
+- [x] Repair history model
+- [x] SHA-256 hash-chain implementation
+- [x] Chain verification
+- [x] Transactional repair append
+- [x] Product-level concurrency control
+- [x] Initial automated tests
+- [x] Docker-based local infrastructure
+
+### Phase 2 — Identity and authorization
+- [x] Local Keycloak infrastructure
+- [ ] Dedicated application realm and clients
+- [ ] Spring Security resource-server integration
+- [ ] JWT issuer and audience validation
+- [ ] Customer, technician, manufacturer, and administrator roles
+- [ ] Product ownership and service authorization
+
+### Phase 3 — Product lifecycle intelligence
+- [ ] Product ownership transitions
+- [ ] Component-level provenance
+- [ ] Warranty intelligence
+- [ ] Maintenance recommendations
+- [ ] Technician verification
+- [ ] Repair evidence management
+
+### Phase 4 — Distributed trust and resilience
+- [ ] External hash-root anchoring
+- [ ] Offline-first repair capture
+- [ ] Conflict-aware synchronization
+- [ ] Audit and observability
+- [ ] Backup and disaster recovery
+- [ ] Security and performance testing
+
+## 13 — Design principles
+
+REPAIRROOT is guided by a small set of engineering principles:
+
+**Integrity over convenience**  
+Important lifecycle events should have an explicit, verifiable relationship to previous records.
+
+**Consistency before distribution**  
+Establish clear transactional boundaries before introducing distributed complexity.
+
+**Modularity without unnecessary fragmentation**  
+Keep domain responsibilities separate without prematurely introducing microservices.
+
+**Security as an architectural concern**  
+Identity, authorization, privacy, and auditability must be designed into the system rather than added as superficial features.
+
+**Honest engineering**  
+Distinguish implemented capabilities, tested behavior, assumptions, and future work.
+
+## 14 — Project status
+
+**Status: Active development · Early engineering foundation**
+
+REPAIRROOT currently demonstrates a product identity model, repair-history API, SHA-256 hash-chain verification, transactional concurrency control, automated tests, and containerized local infrastructure.
+
+It is an evolving engineering project. Production deployment, complete identity integration, ownership controls, external audit anchoring, and operational hardening remain outstanding.
+
+---
+
+## Repository
+
+**GitHub:** https://github.com/akankshad1712/REPAIRROOT
+
+Built as an exploration of trustworthy product lifecycle infrastructure.
+
+*REPAIRROOT — Every product has a history. Make that history verifiable.*
