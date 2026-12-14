@@ -30,7 +30,7 @@ Product information is often fragmented across manufacturers, retailers, service
 
 REPAIRROOT aims to solve this problem through persistent product identities, structured repair records, and cryptographic hash-chain integrity verification.
 
-### The vision
+
 
 
 ### The problem we address
