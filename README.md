@@ -32,7 +32,6 @@ REPAIRROOT aims to solve this problem through persistent product identities, str
 
 ### The vision
 
-> Build trust into the entire lifecycle of a physical product — from its identity to its repair history and beyond.
 
 ### The problem we address
 
